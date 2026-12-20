@@ -88,9 +88,9 @@ The [`Press Pack`](Press%20Pack) folder contains official images in **20 languag
 | [`home/<lang>/`](Press%20Pack/home) | `phone-angle.png` and `three-phones.png` renders |
 | [`opengraphs/<lang>/`](Press%20Pack/opengraphs) | Social sharing images for the main pages of the website |
 | [`app-store/<lang>/`](Press%20Pack/app-store) | App Store images: `iphone/` (10, iPhone 6.7") and `ipad/` (10, iPad 12.9") |
-| [`google-play/<lang>/`](Press%20Pack/google-play) | 10 Google Play images |
+| [`google-play/<lang>/`](Press%20Pack/google-play) | 8 Google Play images |
 
-Download everything from the [latest release](https://github.com/62fixolab/Scooter-Tools-App/releases/latest).
+Download everything as a [ZIP file](https://github.com/62fixolab/Scooter-Tools-App/archive/refs/heads/main.zip).
 
 ---
 
