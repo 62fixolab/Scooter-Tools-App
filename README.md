@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://scootertools.app">
-    <img width="256" height="256" src="https://scootertools.app/favicon.ico" alt="Scooter Tools App Icon">
+    <img width="256" height="256" src="assets/app-icon.png" alt="Scooter Tools App Icon">
   </a>
 </p>
 
